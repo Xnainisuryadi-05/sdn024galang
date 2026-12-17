@@ -1,0 +1,8 @@
+# robots.txt untuk SD Negeri 024 Galang
+# GANTI "GANTI-DENGAN-ALAMAT-WEB-ANDA" dengan alamat web sekolah, contoh: www.sdn024galang.sch.id
+# (atau unduh versi yang sudah benar dari panel Tampilan > Pencarian Google di web ini)
+
+User-agent: *
+Allow: /
+
+Sitemap: https://GANTI-DENGAN-ALAMAT-WEB-ANDA/sitemap.xml
